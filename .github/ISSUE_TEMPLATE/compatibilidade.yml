@@ -1,0 +1,44 @@
+name: Compatibilidade de GPU
+description: Registrar um sensor, controle ou limitação em uma combinação de placa e driver.
+title: "[Compatibilidade] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Para falhas de segurança, siga [SECURITY.md](https://github.com/Personed/Brasa/blob/main/SECURITY.md).
+        Não inclua seriais, caminhos pessoais ou o diário bruto. Não altere a placa para abrir um relato.
+  - type: input
+    id: build
+    attributes:
+      label: Versão ou commit do Brasa
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: GPU e variante, Windows e driver
+      placeholder: "Modelo da placa, memória, build do Windows, versão do driver"
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Origem da evidência
+      options:
+        - Hardware físico
+        - Máquina virtual
+        - Simulação ou replay
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Operação e resultado
+      description: Informe o sensor ou controle, os passos, a expectativa, o resultado observado e a mensagem do aplicativo.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Evidência sanitizada e limitações
+      description: Informe os dados disponíveis sem revelar informações pessoais. Não execute novos ajustes físicos para preencher este campo.

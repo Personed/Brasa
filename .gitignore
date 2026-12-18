@@ -1,0 +1,36 @@
+# Cargo e ferramentas de build
+/target/
+**/*.rs.bk
+/dist/
+/artifacts/
+/out/
+/.cache/
+
+# Apenas dados locais de execução. Fixtures de teste ficam em tests/fixtures.
+/data/
+/evidence/
+/recovery/
+/sessions/
+/logs/
+*.etl
+*.dmp
+*.pdb
+*.log
+
+# Chaves e configuração local
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+*.snk
+
+# Editores e Windows
+/.vs/
+/.idea/
+Thumbs.db
+Desktop.ini
+
+# Cargo.lock deve ser versionado para os executáveis do Brasa.
